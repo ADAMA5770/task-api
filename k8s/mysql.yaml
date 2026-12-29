@@ -1,12 +1,5 @@
-apiVersion: v1
-kind: Secret
-metadata:
-  name: mysql-secret
-  namespace: devops-l3gl
-type: Opaque
-data:
-  MYSQL_ROOT_PASSWORD: cm9vdHBhc3N3b3Jk
----
+# Le secret mysql-secret n'est pas dans le dépôt. À créer avant le déploiement :
+# kubectl create secret generic mysql-secret -n devops-l3gl --from-literal=MYSQL_ROOT_PASSWORD='votre-mot-de-passe'
 apiVersion: v1
 kind: ConfigMap
 metadata:
